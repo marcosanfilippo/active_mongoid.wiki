@@ -1,1 +1,1 @@
-Welcome to the active_mongoid wiki!
+Welcome to the marcosanfilippo/active_mongoid wiki!
