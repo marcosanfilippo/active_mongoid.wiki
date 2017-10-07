@@ -1,0 +1,1 @@
+The original gem has a bug, because its renaming of some methods override the Mongoid's one.
